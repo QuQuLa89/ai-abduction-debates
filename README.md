@@ -4,6 +4,28 @@ AIとの対話やアブダクション（仮説形成）を通じて執筆され
 
 本リポジトリで公開されているすべてのコンテンツ（記事、議論ログ、評価フィードバックなど）は、誰でも自由にコピー、改変、配布、商用利用することができます。インスパイア元として使用したり、ご自身のブログに転載したり、アイデアをそのまま活用していただいて構いません。
 
+## Webサイト（一覧・検索）
+
+収録記事は一覧表示・検索ができるWebサイトからも閲覧できます（GitHub Pages）。
+
+- サイトURL: `https://<GitHubユーザー名>.github.io/ai-abduction-debates/`（下記手順でPagesを有効化すると生成されます）
+- ソース: [index.html](index.html) / [article.html](article.html) / [assets/](assets/)
+
+### GitHub Pagesの有効化手順
+
+1. GitHubリポジトリの **Settings > Pages** を開く。
+2. **Build and deployment > Source** を `Deploy from a branch` に設定。
+3. **Branch** を `main` / `/ (root)` に設定して保存。
+4. 数分後、上記URLでサイトが公開される。
+
+### 新しい記事を追加したとき
+
+`contents/` に新しいフォルダを追加し、本READMEの「収録記事一覧」にタイトル・テーマを追記したら、以下を実行してサイトの一覧データ（`assets/js/data.js`）を再生成してください。
+
+```bash
+python scripts/build_data.py
+```
+
 ## ワークフロー（制作プロセス）
 
 本リポジトリの記事は、以下の生成AIワークフローを通じて制作されています。
@@ -21,7 +43,7 @@ AIとの対話やアブダクション（仮説形成）を通じて執筆され
 - `debate.md`: 記事執筆に向けたAI同士の議論ログ
 - `engagement_feedback.md`: 記事のエンゲージメント向上のためのフィードバックログ
 
-### 収録記事一覧
+### 収録記事一覧（一部）
 
 - **[narrated-decision-making-vs-textbook-learning](20260717-021342_narrated-decision-making-vs-textbook-learning/)**
   - タイトル：「教科書はもう終わり」と言う前に、実況型プログラミング学習が本当に変えたものを見極める
