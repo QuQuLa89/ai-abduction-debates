@@ -83,6 +83,9 @@ Antigravity を使う場合は、制作から `build_data.py` の再生成まで
 - **[synthetic-data-dream-rem-sleep](20260724-232012_synthetic-data-dream-rem-sleep/)**
   - タイトル：AIは「夢」を見て賢くなれるか──合成データ生成に潜む睡眠のヒント
   - テーマ：人間の夢生成メカニズム（記憶解体・ノイズ挿入・感情タグ再構成）を模倣した合成データ生成が、過学習とハルシネーションを克服できるかの検証。
+- **[ai-love-other-minds-costly-signaling](20261201-215218_ai-love-other-minds-costly-signaling/)**
+  - タイトル：「心がないから偽物」なのか ― 有限性とシグナリング理論が照らすAIとの友愛の境界線
+  - テーマ：相手の内面を客観的に証明できない制約のもとで、有限性・機会費用・離脱権を設計したAIが人間同士と同等の友愛構造を成立させられるか（Costly Signaling Theory による検証）。
 
 ## ライセンス
 
